@@ -1,0 +1,13 @@
+{
+  "name": "quiz-leaderboard-system",
+  "version": "1.0.0",
+  "description": "Quiz leaderboard aggregator with deduplication",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
